@@ -81,6 +81,6 @@ tftpd/
 └─ package.json
 ```
 
-## 开发说明
+## 维护状态
 
-当前文档以 `PRD_V1.md` 与 `AGENT_IMPLEMENTATION_GUIDE.md` 为准；若两者与历史描述冲突，以 v1 MVP 边界优先。
+项目当前以稳定维护为主。历史开发过程文档不再随源码发布，后续使用说明、贡献流程和安全注意事项以本 README、`CONTRIBUTING.md`、`SECURITY.md` 为准。
