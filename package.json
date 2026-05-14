@@ -1,0 +1,64 @@
+{
+  "name": "tftp-file-manager",
+  "version": "1.0.0",
+  "description": "TFTP可视化文件管理软件 - 替代tftpd64",
+  "main": "dist-electron/main.js",
+  "author": "TFTP Manager Team",
+  "license": "MIT",
+  "keywords": [
+    "tftp",
+    "electron",
+    "react",
+    "typescript",
+    "embedded",
+    "file-transfer"
+  ],
+  "engines": {
+    "node": ">=18",
+    "npm": ">=9"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && electron-builder",
+    "build:dir": "tsc && vite build && electron-builder --dir",
+    "build:win": "tsc && vite build && electron-builder --win",
+    "build:mac": "tsc && vite build && electron-builder --mac",
+    "build:linux": "tsc && vite build && electron-builder --linux",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "lint:fix": "eslint . --ext ts,tsx --fix",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist dist-electron release node_modules/.vite",
+    "reinstall": "npm run clean && npm install"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "antd": "^5.22.0",
+    "zustand": "^5.0.0",
+    "@ant-design/icons": "^5.5.0",
+    "electron-log": "^5.2.0",
+    "electron-store": "^10.0.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/node": "^22.0.0",
+    "@types/uuid": "^10.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.0",
+    "vite-plugin-electron": "^0.28.0",
+    "vite-plugin-electron-renderer": "^0.14.0",
+    "electron": "^32.0.0",
+    "electron-builder": "^25.0.0",
+    "eslint": "^9.12.0",
+    "@eslint/js": "^9.12.0",
+    "globals": "^15.0.0",
+    "typescript-eslint": "^8.0.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.0",
+    "rimraf": "^6.0.0"
+  }
+}

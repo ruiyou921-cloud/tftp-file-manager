@@ -1,0 +1,62 @@
+.app-layout {
+  height: 100vh;
+  background: #f0f2f5;
+}
+
+.app-sider {
+  background: #fff !important;
+  border-right: 1px solid #f0f0f0;
+}
+
+.app-content {
+  padding: 16px;
+  background: #f0f2f5;
+  overflow: auto;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+  box-shadow: 0 1px 4px rgba(0, 21, 41, 0.08);
+}
+
+.app-header-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-header-title h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1890ff;
+}
+
+.app-header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.status-indicator.connected {
+  background: #f6ffed;
+  color: #52c41a;
+}
+
+.status-indicator.disconnected {
+  background: #fff2f0;
+  color: #ff4d4f;
+}
